@@ -1,0 +1,93 @@
+dataset,slide_id,patient_id,label,reason
+panda,1fc02c67c10dae06aa3f259d8374a31a,1fc02c67c10dae06aa3f259d8374a31a,1,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+panda,1ff4d64bee09dc1b72b7a2adb9dd097a,1ff4d64bee09dc1b72b7a2adb9dd097a,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+panda,3790f55cad63053e956fb73027179707,3790f55cad63053e956fb73027179707,0,no titan features: no patch coordinates (no tissue patch at 20x); no gigapath features: no patch coordinates (no tissue patch at 20x)
+panda,a043e7be47fa98c814af7969a55f8bc6,a043e7be47fa98c814af7969a55f8bc6,0,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+panda,a04846524f108bb046c4e39f3dcce5d3,a04846524f108bb046c4e39f3dcce5d3,5,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+panda,a04d7b32a88c1d2f397b67ff083f5313,a04d7b32a88c1d2f397b67ff083f5313,0,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+panda,a04e7045f6c84f25498e256ebff77ac2,a04e7045f6c84f25498e256ebff77ac2,1,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+panda,a05442db760d52a1763492f9ca03ca0d,a05442db760d52a1763492f9ca03ca0d,1,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+bracs,BRACS_1003693,186,3,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1003715,187,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1379,106,4,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1591,58,2,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1597,62,5,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1601,62,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1602,62,5,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1607,65,5,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+bracs,BRACS_1791,122,2,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+nsclc,TCGA-18-3411-01Z-00-DX1.D9228674-5B13-44CB-A7AE-C64FD97A3BBB,TCGA-18-3411,1,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-18-3412-01Z-00-DX1.699A17A5-356B-42F8-815A-5DBD60293242,TCGA-18-3412,1,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-8552-01Z-00-DX1.69631717-0E05-49C1-B112-15C2E36BC2F8,TCGA-97-8552,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-A4LX-01Z-00-DX1.B2334672-A626-4E74-B4D1-A79F70F65909,TCGA-97-A4LX,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-A4M1-01Z-00-DX1.1C4B8247-BA3F-4841-BC9D-554F03F7894C,TCGA-97-A4M1,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-A4M2-01Z-00-DX1.5C72522C-1538-4D68-B517-5FB05A9D401A,TCGA-97-A4M2,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-A4M3-01Z-00-DX1.16330A66-2501-48D2-AF6A-713698BF6918,TCGA-97-A4M3,0,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+nsclc,TCGA-97-A4M5-01Z-00-DX1.283AFBA6-A349-425F-A18E-5CA186084C23,TCGA-97-A4M5,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-97-A4M6-01Z-00-DX1.01D83621-3D8E-4339-9F9B-CBD3083D5AE0,TCGA-97-A4M6,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-97-A4M7-01Z-00-DX1.111ED60D-6E4A-47E9-AFD0-C2A109DE2C60,TCGA-97-A4M7,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-97-A4M7-01Z-00-DX2.9D0A8A7E-5A84-439B-B3D1-DFA22BC6ED87,TCGA-97-A4M7,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-7458-01Z-00-DX1.10ea0b2c-c763-40d1-83a4-3d4ae957fdb0,TCGA-99-7458,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-8025-01Z-00-DX1.76d4e012-91a7-4f1d-ba0f-4cecd812ec49,TCGA-99-8025,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-8028-01Z-00-DX1.23de89b1-67f8-41fb-980a-010ea190d687,TCGA-99-8028,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-8032-01Z-00-DX1.7380b78f-ea25-43e0-ac90-194b5c6b1432,TCGA-99-8032,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-8033-01Z-00-DX1.06f8ca81-c0a7-4ab5-b2fe-d5fc6671e29d,TCGA-99-8033,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-99-AA5R-01Z-00-DX1.4DE7FC30-D338-49CE-B8D9-EB0F34A3DD0B,TCGA-99-AA5R,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-J2-8192-01Z-00-DX1.A784F381-7906-480F-99A1-0B88005953A0,TCGA-J2-8192,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-J2-8194-01Z-00-DX1.7700924D-B6AF-46A7-A7D7-B5C17A66C5F7,TCGA-J2-8194,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-J2-A4AD-01Z-00-DX1.C3C3B0C6-0666-4CCF-8422-345560B237DA,TCGA-J2-A4AD,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-J2-A4AE-01Z-00-DX1.42C5DE4A-7787-4E59-8969-D12503262C96,TCGA-J2-A4AE,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-J2-A4AG-01Z-00-DX1.487780B8-18E7-494A-8054-5637239870EB,TCGA-J2-A4AG,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L4-A4E5-01Z-00-DX1.C2A5EF71-1F40-4E34-AC30-58D7121C1338,TCGA-L4-A4E5,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L4-A4E6-01Z-00-DX1.1B537DE0-2CE3-4B90-9ED3-71F1F8747EE9,TCGA-L4-A4E6,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A443-01Z-00-DX1.9F68A13A-2865-41BF-88A7-B0DF75961C6F,TCGA-L9-A443,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A444-01Z-00-DX1.88CF6F01-0C1F-4572-81E3-1A5790692861,TCGA-L9-A444,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A50W-01Z-00-DX1.21FAAB58-58EF-4A6A-8F0A-16D9AB9B1056,TCGA-L9-A50W,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A5IP-01Z-00-DX1.E699D989-8BB8-41DF-9B95-A880858653E6,TCGA-L9-A5IP,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83,TCGA-L9-A743,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A7SV-01Z-00-DX1.153B8E2D-54CE-4747-A22E-7A6ADCA03DB5,TCGA-L9-A7SV,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-L9-A8F4-01Z-00-DX1.E2BBB8DE-94E2-4781-9B55-8A4CFBF8A69D,TCGA-L9-A8F4,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MN-A4N1-01Z-00-DX1.07CD10C3-73A7-47E5-AD45-45458CE33107,TCGA-MN-A4N1,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MN-A4N1-01Z-00-DX2.9B0852C4-16BF-4962-B86F-E2570E48A89E,TCGA-MN-A4N1,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MN-A4N4-01Z-00-DX1.7D8352EF-7A4B-4084-9612-CF92D9D16041,TCGA-MN-A4N4,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MN-A4N4-01Z-00-DX2.9550732D-8FB1-43D9-B094-7C0CD310E9C0,TCGA-MN-A4N4,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MN-A4N5-01Z-00-DX1.D0FBA0D2-6245-4EFD-AF2B-849215600DBE,TCGA-MN-A4N5,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4SV-01Z-00-DX1.5430F2CF-BE4B-42D6-9CD4-92E6FB3F6E99,TCGA-MP-A4SV,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4SW-01Z-00-DX1.A6651B25-A35A-4BDE-9EBF-D264A02003C8,TCGA-MP-A4SW,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4SY-01Z-00-DX1.9535274F-C850-409E-80A1-B933B2F1A110,TCGA-MP-A4SY,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T2-01Z-00-DX1.ADE8B45C-26F3-465E-ADB6-2C36E6326974,TCGA-MP-A4T2,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T4-01Z-00-DX1.5F72FF0B-59C0-4E95-A8C1-BF22A948F7AC,TCGA-MP-A4T4,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T6-01Z-00-DX1.085C4F5A-DB1B-434A-9D62-E2187D133B0A,TCGA-MP-A4T6,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T7-01Z-00-DX1.C74D7A5B-1D1A-423B-85CA-C11E0CCF5873,TCGA-MP-A4T7,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T8-01Z-00-DX1.3ECB340F-66C7-4F64-8E00-463BF82AAD83,TCGA-MP-A4T8,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4T9-01Z-00-DX1.F7B341C4-EBCD-455F-BE90-3B77AC6B76EC,TCGA-MP-A4T9,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TA-01Z-00-DX1.11DDADA4-B7A2-4216-9B18-7AD993AE12E4,TCGA-MP-A4TA,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TC-01Z-00-DX1.C7DB4A7F-F6B8-4FA0-84C1-9B87D41C7749,TCGA-MP-A4TC,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TD-01Z-00-DX1.937DEBC9-F5D5-4682-AA9A-13D8226EE06C,TCGA-MP-A4TD,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TE-01Z-00-DX1.B4680570-FD2E-47A5-8D50-A508CEB6A62C,TCGA-MP-A4TE,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TF-01Z-00-DX1.F98B0438-6D32-4EA3-ABA8-E624457EA658,TCGA-MP-A4TF,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TH-01Z-00-DX1.E89D2C19-F9B2-4BF2-AA5F-6104CBC076D1,TCGA-MP-A4TH,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TI-01Z-00-DX1.08AB4C0B-F953-41B5-A9BB-7452A8E34A54,TCGA-MP-A4TI,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TJ-01Z-00-DX1.14EDBE5C-5D0C-4002-BE95-AF5C9D9F3D43,TCGA-MP-A4TJ,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A4TK-01Z-00-DX1.57494698-D9D9-4C04-AAB2-16616CCFDCC9,TCGA-MP-A4TK,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-MP-A5C7-01Z-00-DX1.26E5FA5A-3E6D-4CD3-8FA2-F331B7012311,TCGA-MP-A5C7,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A4YF-01Z-00-DX1.4A3DE76A-9F1E-4766-A013-5E7E3A665071,TCGA-NJ-A4YF,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A4YG-01Z-00-DX1.507BAE41-5EE9-4657-AAD1-AD456750BA2F,TCGA-NJ-A4YG,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A4YI-01Z-00-DX1.C4111D01-27BF-486F-8E0E-C8053DB16133,TCGA-NJ-A4YI,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A4YP-01Z-00-DX1.148BFF66-4DC7-468C-8783-97F27C2E1245,TCGA-NJ-A4YP,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A4YQ-01Z-00-DX1.56C29975-77E9-4822-A9E1-83AD70D6C5F7,TCGA-NJ-A4YQ,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A55A-01Z-00-DX1.42C356FE-52A3-4A60-886B-75F84ADBC534,TCGA-NJ-A55A,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A55O-01Z-00-DX1.8E23C821-B8BB-4D89-9E38-E97424A685CE,TCGA-NJ-A55O,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A55R-01Z-00-DX1.2E2B3642-4E1C-47DB-AF7B-988D586C0986,TCGA-NJ-A55R,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-NJ-A7XG-01Z-00-DX1.4A876254-653C-410B-A36C-55FC41C1DD93,TCGA-NJ-A7XG,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-O1-A52J-01Z-00-DX1.26F6ECCA-D614-4950-98E6-4D76E82F71B4,TCGA-O1-A52J,0,no gigapath features: patch-feature extraction did not complete
+nsclc,TCGA-S2-AA1A-01Z-00-DX1.4B5D5FAE-8305-4D2D-B245-584589352886,TCGA-S2-AA1A,0,no gigapath features: patch-feature extraction did not complete
+dhmc_rcc,DHMC_0001,DHMC_0001,0,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+tcga_rcc,TCGA-5P-A9KA-01Z-00-DX1.6F4914E0-AB5D-4D5F-8BF6-FB862AA63A87,TCGA-5P-A9KA,3,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+tcga_rcc,TCGA-5P-A9KC-01Z-00-DX1.F3D67C35-111C-4EE6-A5F7-05CF8D01E783,TCGA-5P-A9KC,3,"both feature files exist, but the slide is absent from the test list used for the reported runs"
+tcga_rcc,TCGA-B0-4839-01Z-00-DX1.0c13b082-d7e6-4327-b5cc-ab6bd99b78aa,TCGA-B0-4839,4,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+tcga_rcc,TCGA-B0-5696-01Z-00-DX1.73c27995-9401-43bd-80ff-6ee9dadcbd5a,TCGA-B0-5696,4,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+tcga_rcc,TCGA-KL-8334-01Z-00-DX1.bc0857e2-938f-497a-ab63-38bc87e1af30,TCGA-KL-8334,2,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+tcga_rcc,TCGA-UZ-A9PQ-01Z-00-DX1.C2CB0E94-2548-4399-BCAB-E4D556D533EF,TCGA-UZ-A9PQ,3,no titan features: tissue segmentation did not complete (stale .lock file); no gigapath features: tissue segmentation did not complete (stale .lock file)
+tcga_rcc,TCGA-Y8-A895-01Z-00-DX1.3F0C49CF-991F-495F-8E0D-D51F7393E271,TCGA-Y8-A895,3,no gigapath features: patch-feature extraction did not complete (stale .lock file)
+tcga_rcc,TCGA-Y8-A8RY-01Z-00-DX1.E111130F-F693-4A13-8F9C-13BF7974AEF0,TCGA-Y8-A8RY,3,no gigapath features: patch-feature extraction did not complete (stale .lock file)

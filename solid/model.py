@@ -1,4 +1,5 @@
-"""Slide encoder: gated ABMIL aggregator -> projection into the shared 1024-d space -> classifier."""
+"""Slide encoder (Section 3.1 of the paper): gated ABMIL aggregator -> visual projection head (linear) into the shared
+1024-d space -> L2 normalisation -> classifier (ReLU + linear layer)."""
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -7,7 +8,8 @@ EMB = 1024
 
 
 class ABMIL(nn.Module):
-    """Gated attention MIL pooling (Ilse et al., 2018) with linear + GELU layers before and after pooling."""
+    """Gated attention MIL pooling (Ilse et al., 2018; attention dimension 512) with a linear + GELU + dropout (0.1)
+    layer before and after pooling."""
 
     def __init__(self, dim, hidden=512, dropout=0.1):
         super().__init__()
@@ -35,10 +37,10 @@ class SOLIDModel(nn.Module):
         self.projection = nn.Linear(dim, EMB)
 
     def forward(self, x, mask=None):
-        """Returns the slide embedding in the shared space (before normalisation) and the class logits."""
+        """Returns the L2-normalised slide embedding v in the shared space and the class logits c(v)."""
         feat, _ = self.agg(x, mask)
-        e = self.projection(feat)
-        return e, self.classifier(e)
+        v = F.normalize(self.projection(feat).float(), dim=-1)
+        return v, self.classifier(v)
 
     @torch.no_grad()
     def attention(self, x, mask=None):
